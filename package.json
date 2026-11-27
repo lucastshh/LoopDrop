@@ -8,10 +8,10 @@
     "start": "next start"
   },
   "dependencies": {
-    "ethers": "^6.16.0",
-    "next": "^16.2.9",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
+    "react-dom": "~19.2.4",
+    "ethers": "~6.15.0",
+    "react": "~19.2.4",
+    "next": "~16.2.9"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

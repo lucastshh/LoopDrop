@@ -297,7 +297,7 @@ export default function Home() {
                             <span style={{ fontFamily: "Courier New, monospace" }}>{loop.title}</span>
                             <div>{loop.tags.map(t => <span key={t} className="tag">{t}</span>)}</div>
                           </td>
-                          <td style={{ textAlign: "center", padding: "3px 4px", fontFamily: "Courier New, monospace" }}>{loop.bpm}</td>
+                          <td style={{ textAlign: "center", padding: "3px 4px", fontFamily: "Courier New, monospace" }}>{Math.min(240, Math.max(40, Math.round(loop.bpm)))}</td>
                           <td style={{ textAlign: "center", padding: "3px 4px", fontFamily: "Courier New, monospace" }}>{loop.key}</td>
                           <td style={{ textAlign: "center", padding: "3px 4px", color: "#555" }}>{loop.plays}</td>
                           <td style={{ textAlign: "center", padding: "3px 4px" }}>
